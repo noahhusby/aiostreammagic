@@ -891,6 +891,8 @@ class StreamMagicClient:
         """Set the sleep timer for the device."""
         if self._sleep_timer is None:
             raise StreamMagicError("Sleep timer is not supported on this device")
+        if duration_seconds <= 0:
+            raise StreamMagicError("Sleep timer duration must be greater than 0")
         await self.request(
             ep.SLEEP_TIMER,
             params={
