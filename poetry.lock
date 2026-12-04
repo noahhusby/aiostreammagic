@@ -1532,4 +1532,4 @@ docs = ["pdoc"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12"
-content-hash = "d12622b37ec81633d06ada2a12015d3a38eec67ef383dc2c5046f8db2fddfec2"
+content-hash = "da931a8609be28f203a655698f860cef6d39452ec60fab19d2f718e18439be29"
